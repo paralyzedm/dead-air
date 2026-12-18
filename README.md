@@ -14,4 +14,4 @@ Then my mother, calling me in for dinner.
 
 ---
 
-[03:17　 →　 room 317](https://github.com/gepezucijit36/room-317)
+[03:17　 →　 room 317](https://github.com/paralyzedm/room-317)
